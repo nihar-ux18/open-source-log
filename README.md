@@ -35,4 +35,4 @@ A running record of my pull requests. **5 merged, 1 approved, 1 open.**
 ## [Whitenoise](https://github.com/marmot-protocol/whitenoise)
 
 - Engineering contribution, merged.
-  PR: #595
+  PR: [#595](https://github.com/marmot-protocol/whitenoise/pull/595)
